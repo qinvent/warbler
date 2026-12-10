@@ -1,4 +1,4 @@
-!spec/rails7_stub/Gemfile.lock
+!spec/rails8_stub/Gemfile.lock
 *.sqlite3-*
 .bundle
 .idea
